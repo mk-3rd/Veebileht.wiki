@@ -3,11 +3,12 @@ Mis on lehe eesmärk ja mida see sisaldab?
 Lehe eesmärk on tutvustada metsandus valdkonna ettevõtet Silvestre OÜ ja ettevõtte pakutavaid teenuseid. Veebileht sisaldab infot ettevõtte kohta, 3 vahelehte, galeriid, loendurit ja hinnapäringu lahtreid
 
 Kes on tiimiliikemed?
-Jaan Koort
-Martin Kisand
-Kristiina Köster
+-Jaan Koort
+-Martin Kisand
+-Kristiina Köster
 
 Milline on tiimisisene tööjaotus?
+
 Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad tööülesanded. Kõik liikmed täitsid vajalikud tööülesanded ja aitasid üksteist probleemide ilmnemisel. 
 
 Millised raskused esinesid?
