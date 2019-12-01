@@ -22,5 +22,6 @@ Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad
 
 
 
-JavaScript-i link, kust võeti kood: 
-https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow_auto
+JavaScript-i lingid, kust võeti koodijupid: 
+1. https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow_auto
+2. https://codepen.io/shivasurya/pen/FatiB
