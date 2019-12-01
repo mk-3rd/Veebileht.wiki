@@ -15,7 +15,7 @@ Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad
 -Merge konfliktidest arusaamine ja lahendamine kulutas rohkelt aega . Tiimiliikmed näevad eri arvutites erinevat pilti, seega pidime saatma ekraanitõmmiseid veebilehest, et tuvastada, kelle koodis on probleem. 
 
 **Mida õppisite?**
-- Iga väike muudatus tuleb lükata githubi üles, et tiimikaaslastel ei tuleks konflikte šokeerivalt palju. 
+- Iga väike muudatus tuleb lükata githubi üles, et tiimikaaslastel ei tuleks liialt palju merge konflikte. 
 - Õppisime CSS, HTML, JavaScripti kirjutama
 - Aega planeerima
 - Meeskonnas töötama
