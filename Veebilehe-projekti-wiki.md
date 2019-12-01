@@ -12,7 +12,7 @@ Lehe eesmärk on tutvustada metsandus valdkonna ettevõtet Silvestre OÜ ja ette
 Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad tööülesanded. Kõik liikmed täitsid vajalikud tööülesanded ja aitasid üksteist probleemide ilmnemisel. 
 
 **Millised raskused esinesid?**
--Merge konfliktidest arusaamine ja lahendamine kulutas . Tiimiliikmed näevad eri arvutites erinevat pilti, seega pidime saatma ekraanitõmmiseid veebilehest, et tuvastada, kelle koodis on probleem. 
+-Merge konfliktidest arusaamine ja lahendamine kulutas rohkelt aega . Tiimiliikmed näevad eri arvutites erinevat pilti, seega pidime saatma ekraanitõmmiseid veebilehest, et tuvastada, kelle koodis on probleem. 
 
 **Mida õppisite?**
 - Iga väike muudatus tuleb lükata githubi üles, et tiimikaaslastel ei tuleks konflikte šokeerivalt palju. 
