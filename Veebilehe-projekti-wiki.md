@@ -1,6 +1,6 @@
 **Mis on lehe eesmärk ja mida see sisaldab?**
 
-Lehe eesmärk on tutvustada metsandus valdkonna ettevõtet Silvestre OÜ ja ettevõtte pakutavaid teenuseid. Veebileht sisaldab infot ettevõtte kohta, 3 vahelehte, galeriid, loendurit ja hinnapäringu lahtreid
+Lehe eesmärk on tutvustada metsandus valdkonna fiktsionaalset ettevõtet Silvestre OÜ ja ettevõtte pakutavaid teenuseid. Veebileht sisaldab infot ettevõtte kohta, 3 vahelehte, galeriid, loendurit ja hinnapäringu lahtreid
 
 **Kes on tiimiliikemed?**
 - Jaan Koort
