@@ -1,20 +1,20 @@
-Mis on lehe eesmärk ja mida see sisaldab?
+**Mis on lehe eesmärk ja mida see sisaldab?**
 
 Lehe eesmärk on tutvustada metsandus valdkonna ettevõtet Silvestre OÜ ja ettevõtte pakutavaid teenuseid. Veebileht sisaldab infot ettevõtte kohta, 3 vahelehte, galeriid, loendurit ja hinnapäringu lahtreid
 
-Kes on tiimiliikemed?
+**Kes on tiimiliikemed?**
 - Jaan Koort
 - Martin Kisand
 - Kristiina Köster
 
-Milline on tiimisisene tööjaotus?
+**Milline on tiimisisene tööjaotus?**
 
 Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad tööülesanded. Kõik liikmed täitsid vajalikud tööülesanded ja aitasid üksteist probleemide ilmnemisel. 
 
-Millised raskused esinesid?
+**Millised raskused esinesid?**
 -Merge konfliktidest arusaamine ja lahendamine kulutas . Tiimiliikmed näevad eri arvutites erinevat pilti, seega pidime saatma ekraanitõmmiseid veebilehest, et tuvastada, kelle koodis on probleem. 
 
-Mida õppisite?
+**Mida õppisite?**
 - Iga väike muudatus tuleb lükata githubi üles, et tiimikaaslastel ei tuleks konflikte šokeerivalt palju. 
 - Õppisime CSS, HTML, JavaScripti kirjutama
 - Aega planeerima
