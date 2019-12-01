@@ -24,4 +24,4 @@ Iga tiimiliige panustas veebilehe valmimisse, liimete vahel oli jaotatud kindlad
 
 JavaScript-i lingid, kust võeti koodijupid: 
 1. slideshow: https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow_auto
-2. lonedur: https://codepen.io/shivasurya/pen/FatiB
+2. loendur: https://codepen.io/shivasurya/pen/FatiB
